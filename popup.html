@@ -18,14 +18,37 @@
       <button id="clearBtn" class="btn btn-danger">Clear</button>
     </div>
 
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search: CSS selector, XPath, or text...">
+      <button id="searchBtn" class="btn btn-search">Search</button>
+    </div>
+
     <div class="status">
       <span id="statusText">Ready</span>
       <span id="elementCount" class="badge">0 elements</span>
     </div>
 
+    <div class="view-toggle">
+      <button id="treeViewBtn" class="view-btn active">Tree View</button>
+      <button id="listViewBtn" class="view-btn">List View</button>
+    </div>
+
     <div class="main-content">
-      <div id="results" class="results-panel">
-        <p class="placeholder">Click "Parse Page" to start</p>
+      <div class="content-wrapper">
+        <div class="left-panel">
+          <div id="treeView" class="tree-panel">
+            <p class="placeholder">Click "Parse Page" to start</p>
+          </div>
+          <div id="listView" class="results-panel" style="display: none;">
+            <p class="placeholder">Click "Parse Page" to start</p>
+          </div>
+        </div>
+        <div class="right-panel" id="detailsPanel">
+          <div class="details-header">Element Details</div>
+          <div class="details-content">
+            <p class="placeholder">Click an element to view details</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
