@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Parser Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>HTML Parser Pro</h1>
+      <button id="themeToggle" class="theme-btn">&#9790;</button>
+    </header>
+
+    <div class="controls">
+      <button id="parseBtn" class="btn btn-primary">Parse Page</button>
+      <button id="exportBtn" class="btn btn-secondary">Export Data</button>
+      <button id="clearBtn" class="btn btn-danger">Clear</button>
+    </div>
+
+    <div class="status">
+      <span id="statusText">Ready</span>
+      <span id="elementCount" class="badge">0 elements</span>
+    </div>
+
+    <div class="main-content">
+      <div id="results" class="results-panel">
+        <p class="placeholder">Click "Parse Page" to start</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
